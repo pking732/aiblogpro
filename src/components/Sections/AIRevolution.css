@@ -1,0 +1,99 @@
+.ai-revolution {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  color: var(--color-bg-primary);
+}
+
+.ai-revolution-content {
+  text-align: center;
+}
+
+.ai-revolution-header {
+  margin-bottom: var(--spacing-3xl);
+}
+
+.ai-revolution .section-title {
+  color: var(--color-bg-primary);
+  margin-bottom: var(--spacing-xl);
+}
+
+.ai-revolution-accent {
+  color: var(--color-accent);
+}
+
+.ai-revolution .section-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: var(--line-height-relaxed);
+}
+
+.ai-revolution-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-2xl);
+}
+
+.ai-feature-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  text-align: center;
+  transition: all var(--transition-base);
+  line-height: var(--line-height-relaxed);
+}
+
+.ai-feature-card:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.ai-feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  height: 4rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-full);
+  color: var(--color-bg-primary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.ai-feature-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-bg-primary);
+  margin-bottom: var(--spacing-md);
+  line-height: var(--line-height-tight);
+}
+
+.ai-feature-description {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-relaxed);
+  margin: 0;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .ai-revolution-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+  
+  .ai-feature-card {
+    padding: var(--spacing-lg);
+  }
+  
+  .ai-feature-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+  
+  .ai-feature-title {
+    font-size: var(--font-size-lg);
+  }
+}
