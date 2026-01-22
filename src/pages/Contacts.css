@@ -104,24 +104,34 @@
   line-height: var(--line-height-tight);
 }
 
-.contacts-map {
+.contacts-promo {
   margin-top: var(--spacing-4xl);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-3xl);
+  text-align: center;
+  box-shadow: var(--shadow-lg);
 }
 
-.contacts-map-title {
+.contacts-promo-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contacts-promo-title {
   font-size: var(--font-size-3xl);
   font-weight: var(--font-weight-bold);
-  color: var(--color-text-primary);
-  margin-bottom: var(--spacing-xl);
-  text-align: center;
+  color: var(--color-bg-primary);
+  margin-bottom: var(--spacing-md);
   line-height: var(--line-height-tight);
 }
 
-.map-container {
-  width: 100%;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  box-shadow: var(--shadow-md);
+.contacts-promo-text {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-bg-primary);
+  margin: 0;
+  line-height: var(--line-height-relaxed);
 }
 
 /* Адаптивность */
@@ -143,8 +153,16 @@
   
   .contacts-info-title,
   .contacts-form-title,
-  .contacts-map-title {
+  .contacts-promo-title {
     font-size: var(--font-size-2xl);
+  }
+  
+  .contacts-promo {
+    padding: var(--spacing-2xl);
+  }
+  
+  .contacts-promo-text {
+    font-size: var(--font-size-lg);
   }
   
   .contact-icon {

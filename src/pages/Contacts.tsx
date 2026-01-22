@@ -102,23 +102,17 @@ const Contacts = () => {
           </div>
 
           <motion.div
-            className="contacts-map"
+            className="contacts-promo"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-100px' }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <h2 className="contacts-map-title">Мы на карте</h2>
-            <div className="map-container">
-              <iframe
-                src="https://yandex.ru/map-widget/v1/?ll=37.6173%2C55.7558&z=12"
-                width="100%"
-                height="400"
-                frameBorder="0"
-                allowFullScreen
-                title="Карта"
-                style={{ border: 0, borderRadius: 'var(--radius-lg)' }}
-              />
+            <div className="contacts-promo-content">
+              <h2 className="contacts-promo-title">Акция до конца зимы</h2>
+              <p className="contacts-promo-text">
+                Скидка 15% на первый заказ и бесплатная консультация
+              </p>
             </div>
           </motion.div>
         </div>
